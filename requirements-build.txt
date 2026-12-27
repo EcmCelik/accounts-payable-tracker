@@ -1,0 +1,2 @@
+# Optional, for building a Windows executable.
+pyinstaller
